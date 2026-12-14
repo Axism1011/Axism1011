@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="assets/kali-banner.png" width="100%" alt="AXIS Kali Linux Banner"/>
 </div>
