@@ -1,3 +1,7 @@
+
+<div align="center">
+  <img src="assets/kali-banner.png" width="100%" alt="AXIS Kali Linux Banner"/>
+</div>
 # 👨‍💻 AXIS | Cybersecurity & Linux
 
 ### Welcome to my GitHub!
